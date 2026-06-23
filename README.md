@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InvoicePro — Claude Code Workspace
 
 A fully configured Claude Code developer workspace demonstrating all six configuration
@@ -117,3 +118,6 @@ Copy `.claude/personal-mcp-example.json` to `~/.claude.json` and set:
 ```bash
 export STRIPE_SECRET_KEY="sk_test_your_key_here"
 ```
+=======
+# invoicepro-saas-claude-workspace
+>>>>>>> f0a29d75d732856f56916faa5b03c95939a9fd81
