@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "stripe": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-stripe"],
+      "env": {
+        "STRIPE_SECRET_KEY": "${STRIPE_SECRET_KEY}"
+      },
+      "description": "Personal Stripe MCP connection. Use to inspect live subscription data, payment intents, and webhook events during debugging. DO NOT use in production automation — this is a personal dev tool. Key stored only in your local shell environment."
+    }
+  }
+}
