@@ -26,3 +26,6 @@ export const subscriptions = pgTable(
 
 export type Subscription = typeof subscriptions.$inferSelect;
 export type NewSubscription = typeof subscriptions.$inferInsert;
+
+export { creditNotes, creditNoteStatusEnum } from '@resources/creditNote/creditNote.model';
+export type { CreditNote, NewCreditNote } from '@resources/creditNote/creditNote.model';
